@@ -138,21 +138,3 @@ https://github.com/ParimiBalaji/Employee-Performance-Segmentation-for-HR-Insight
 </a>
 
 </p>
-
----
-
-# 🐍 Contribution Graph
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=120&section=footer"/>
-
-</div>
