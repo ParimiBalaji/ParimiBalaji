@@ -39,7 +39,7 @@ My work focuses on:
 - Implemented **real-time prediction with probability scoring**
 
 🔗 Project:  
-https://github.com/ParimiBalaji/Global-Space-Exploration
+https://github.com/ParimiBalaji/space-mission-predictor
 
 ---
 
